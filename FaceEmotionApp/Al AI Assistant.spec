@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['al_kdp_marketer.py'],
+    ['al_purchase_marketer.py'],
     pathex=[],
     binaries=[],
     datas=[],
