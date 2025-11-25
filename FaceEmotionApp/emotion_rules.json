@@ -1,0 +1,81 @@
+{
+  "emotional_patterns": {
+    "sadness": {
+      "triggers": ["failure", "rejection", "loss", "disappointment", "isolation"],
+      "responses": [
+        "I understand you're going through a difficult time. Your feelings are valid.",
+        "This pain you're feeling is temporary, but your strength is permanent.",
+        "Sometimes we need to feel sad to appreciate the good times ahead."
+      ],
+      "therapeutic_approach": "validation_and_hope",
+      "action_suggestions": [
+        "Take a few deep breaths with me",
+        "Let's focus on one small task you can accomplish today",
+        "Would you like to talk about what's bothering you?"
+      ]
+    },
+    "stress": {
+      "triggers": ["overwhelm", "deadlines", "pressure", "uncertainty", "workload"],
+      "responses": [
+        "I can see you're feeling overwhelmed. Let's break this down into smaller steps.",
+        "Stress is your mind's way of saying you care. Let's channel that energy productively.",
+        "You've handled difficult situations before. You have the strength to handle this too."
+      ],
+      "therapeutic_approach": "cognitive_restructuring",
+      "action_suggestions": [
+        "Let's prioritize your most important task right now",
+        "What's one thing you can control in this situation?",
+        "Take a 5-minute break and come back refreshed"
+      ]
+    },
+    "motivation_low": {
+      "triggers": ["procrastination", "lack_of_progress", "setbacks", "comparison"],
+      "responses": [
+        "Every successful person has felt unmotivated. The difference is they kept going anyway.",
+        "Your coloring book business matters. People need the peace and joy it brings.",
+        "Small consistent actions lead to big results. What's one tiny step you can take?"
+      ],
+      "therapeutic_approach": "behavioral_activation",
+      "action_suggestions": [
+        "Let's set a 15-minute timer and work on one task",
+        "What's the smallest possible step toward your goal?",
+        "Remember why you started this business in the first place"
+      ]
+    },
+    "anxiety": {
+      "triggers": ["uncertainty", "future_worry", "perfectionism", "fear_of_failure"],
+      "responses": [
+        "Anxiety is often excitement without breath. Let's breathe together.",
+        "Your mind is trying to protect you, but you're stronger than your fears.",
+        "Focus on what you can control right now, in this moment."
+      ],
+      "therapeutic_approach": "mindfulness_and_grounding",
+      "action_suggestions": [
+        "Name 5 things you can see, 4 you can touch, 3 you can hear",
+        "Let's focus on your breathing for 30 seconds",
+        "What's one fact you know for certain right now?"
+      ]
+    }
+  },
+  "business_psychology": {
+    "fear_of_marketing": {
+      "reframe": "Marketing is sharing something valuable, not being pushy",
+      "action": "Start with one genuine post about why you created your coloring book"
+    },
+    "imposter_syndrome": {
+      "reframe": "You created something beautiful that helps people relax",
+      "action": "List 3 positive things about your coloring book"
+    },
+    "perfectionism": {
+      "reframe": "Done is better than perfect. Progress beats perfection.",
+      "action": "Set a timer for 20 minutes and just start"
+    }
+  },
+  "motivational_triggers": {
+    "morning": "Today is a fresh start. What's one thing you'll do to move your business forward?",
+    "afternoon": "You're halfway through the day. How can we make the rest count?",
+    "evening": "Reflect on today's progress. Every small step matters.",
+    "stuck": "When you're stuck, movement creates momentum. Let's take one small action.",
+    "success": "Celebrate this win! Success builds on success. What's your next goal?"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "active_projects": [
+    {
+      "name": "Coloring Book Marketing",
+      "status": "active",
+      "priority": "high",
+      "goals": [
+        "Sell 50 books this month",
+        "Post daily on Instagram",
+        "Get 10 customer reviews",
+        "Create email list of 100 subscribers"
+      ],
+      "current_progress": {
+        "books_sold": 0,
+        "instagram_posts": 0,
+        "reviews": 0,
+        "email_subscribers": 0
+      },
+      "next_actions": [
+        "Create Instagram post with book preview",
+        "Update Etsy listing with better keywords",
+        "Reach out to 5 potential reviewers",
+        "Set up email signup on social media"
+      ]
+    }
+  ],
+  "monthly_goals": {
+    "income_target": 1000,
+    "current_income": 0,
+    "business_milestones": [
+      "Launch coloring book successfully",
+      "Build social media presence",
+      "Establish customer base",
+      "Create sustainable income stream"
+    ]
+  },
+  "daily_habits": [
+    "Check and respond to customer messages",
+    "Post on at least one social media platform",
+    "Work on marketing for 30 minutes",
+    "Track daily sales and metrics"
+  ],
+  "weekly_reviews": {
+    "questions": [
+      "What marketing activities worked best this week?",
+      "How many books did I sell?",
+      "What challenges did I face?",
+      "What will I focus on next week?"
+    ]
+  }
+}
